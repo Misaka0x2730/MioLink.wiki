@@ -68,10 +68,9 @@ the debugger type: `Black Magic Probe` (or `Generic Serial`, it doesn't matter),
 and the COM port number for MioLink’s GDB interface:  
 ![image](https://github.com/user-attachments/assets/490934f6-82d9-47d7-afa5-0d1cd17b7b35)
 4. In the _Startup_ tab, in the _Initialization Commands_ input field, copy the basic set of commands from the list above (edited to fit your project, of course):  
-![image](https://github.com/user-attachments/assets/ba81e267-a865-4c42-bc9b-7ad2bb44855a)
+![image](https://github.com/user-attachments/assets/7173d532-4df9-41ca-a0bc-db89c2192adb)
 5. If you want the execution to stop at the main function, enable "Set breakpoint at:" in the _Run Commands_ section below, enter `main` in the input field, and enable "Resume" below:  
 ![image](https://github.com/user-attachments/assets/a995ad65-bc95-453b-a70a-752c94076fed)
-
 6. That’s it! To save the configuration, click Apply, and click Debug to start the debugging process.
 
 
