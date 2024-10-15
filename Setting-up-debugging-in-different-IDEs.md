@@ -20,7 +20,7 @@ Examples of valid values: 100000 (100kHz), 250k (250kHz), 4M (4MHz);
 4. `monitor swdp_scan` – initiates a target scan via the SWD interface.  
 For JTAG use `monitor jtag_scan` instead;  
 4. `att 1` – connects to the target with the specified index.  
-Here, the argument 1 is the index of the target in the output of the swdp_scan/jtag_scan command:  
+Here, the argument 1 is the index of the target in the output of the `swdp_scan`/`jtag_scan` command:  
 ```
 (gdb) monitor swdp_scan
 Target voltage: 3.3V
