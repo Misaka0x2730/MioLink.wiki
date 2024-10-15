@@ -5,9 +5,9 @@
 3. That's it!
 
 ### UART on the 10-pin JTAG connector (works only for MioLink):
-The key difference between MioLink and the current Black Magic Probe is that the JTAG TDI and TDO pins can be used as MioLink UART TX and RX, respectively (TDI - MioLink TX, TDO - MioLink RX) when the target is debugged via SWD.
-
-To enable this, add the command `monitor uart_on_tdi_tdo enable` to the GDB commands.  
+When the target is debugged via the SWD interface, the JTAG TDI and TDO pins can be used as UART TX and RX, respectively (TDI - MioLink TX, TDO - MioLink RX).  
+This allows, for example, using a single 10-pin connector for both target debugging and debug output from the target.
+To enable this feature, add the command `monitor uart_on_tdi_tdo enable` to the GDB commands.  
 To disable, use `monitor uart_on_tdi_tdo disable`.  
 Note that after changing this setting, you need to reopen the port in the terminal program.  
 Also, this setting is NOT saved in non-volatile memory, so you'll need to re-enter the command after restarting the probe.
