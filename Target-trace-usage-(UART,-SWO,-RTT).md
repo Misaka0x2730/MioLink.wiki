@@ -1,6 +1,6 @@
 # UART
 1. Connect the UART pins to MioLink (target's TX to probe's RX and vice versa, target's RX to probe's TX);
-2. Open a terminal program (e.g., Putty) and connect to MioLink's second VCOM with the same parameters configured on the target (example on the screenshot):  
+2. Open a terminal program (e.g., Putty) and connect to MioLink's second VCOM with the same parameters configured on the target (example on the screenshot, 1152008N1):  
 ![image](https://github.com/user-attachments/assets/1bdf81f1-b004-4730-8354-1438451e61a2)
 3. That's it!
 
