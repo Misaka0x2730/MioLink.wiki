@@ -2,5 +2,5 @@ Welcome to the MioLink wiki!
 
 This wiki contains information on how to work with MioLink (a port of [Black Magic Probe](https://github.com/blackmagic-debug/blackmagic/tree/main) on the RP2040).  
 For the most part, all the information will be applicable not only to MioLink but also to Black Magic Probe.  
-In cases where something works only on MioLink, there will be a note saying "Works only on MioLink."
-The table of contents is on the right.
+In cases where something works only on MioLink, there will be a note saying "Works only on MioLink."  
+The table of contents is on the right.  
