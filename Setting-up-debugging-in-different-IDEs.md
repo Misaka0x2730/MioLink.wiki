@@ -1,12 +1,21 @@
 # Basic command set
 Since MioLink (like the BlackMagic Probe on which it is based) works directly with GDB commands, the configuration for debugging will be similar across all IDEs.
 
-The basic set of commands is as follows:
+The basic set of commands for SWD interface:
 ```
 set mem inaccessible-by-default off
 monitor tpwr enable
 monitor frequency 1M
 monitor swdp_scan
+att 1
+```
+
+The basic set of commands for JTAG interface:
+```
+set mem inaccessible-by-default off
+monitor tpwr enable
+monitor frequency 1M
+monitor jtag_scan
 att 1
 ```
 
