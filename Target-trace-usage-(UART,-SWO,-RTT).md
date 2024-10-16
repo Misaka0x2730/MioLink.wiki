@@ -46,3 +46,8 @@ This time, parameters don't matter.
 4. That's it!  
 Keep in mind that the `monitor rtt enable` command also does not persist its state, so RTT should be enabled again after restarting the probe if you need it;
 5. If you encounter issues, you can check the current RTT status with the command `monitor rtt status`.
+
+# Troubleshooting
+This page describes only the basic setup for UART, SWO, and RTT.  
+If you encounter any issues, please refer to the Black Magic Probe documentation for further information: [SWO](https://black-magic.org/usage/swo.html), [RTT](https://black-magic.org/usage/rtt.html).
+
