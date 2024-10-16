@@ -36,3 +36,12 @@ Example (1Mbaud, channel 0): `monitor swo enable 1000000 decode 0`
 This time, parameters don't matter since we already set the speed and channel through the GDB command.
 5. That's it!  
 Keep in mind that the `monitor swo` command does not persist its state, so SWO parameters need to be set again after restarting the probe.
+
+# RTT
+1. Set up RTT in your target’s firmware by including the appropriate RTT initialization functions from the SEGGER RTT library;
+2. Enable the RTT on the probe side: add the command `monitor rtt enable` to your GDB command list.  
+3. Open a terminal program and connect to MioLink's second VCOM.  
+This time, parameters don't matter.
+4. That's it!  
+Keep in mind that the `monitor rtt enable` command also does not persist its state, so RTT should be enabled again after restarting the probe if you need it;
+5. If you encounter issues, you can check the current RTT status with the command `monitor rtt status`.
