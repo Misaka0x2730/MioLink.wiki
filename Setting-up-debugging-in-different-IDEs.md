@@ -26,9 +26,8 @@ If this feature is not needed and the Vtref pin is powered externally, use `moni
 3. `monitor frequency 1M` – sets the interface frequency to 1MHz.  
 This command supports values in Hz, kHz, and MHz.  
 Examples of valid values: 100000 (100kHz), 250k (250kHz), 4M (4MHz);  
-4. `monitor swdp_scan` – initiates a target scan via the SWD interface.  
-For JTAG use `monitor jtag_scan` instead;  
-4. `att 1` – connects to the target with the specified index.  
+4. `monitor swdp_scan` / `monitor jtag_scan` – initiates a target scan via the SWD/JTAG interface.  
+5. `att 1` – connects to the target with the specified index.  
 Here, the argument 1 is the index of the target in the output of the `swdp_scan`/`jtag_scan` command:  
 ```
 (gdb) monitor swdp_scan
