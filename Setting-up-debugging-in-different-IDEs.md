@@ -42,7 +42,7 @@ If you have multiple targets (e.g., in a JTAG chain), specify the index of the d
 1. Open the command line;
 2. Run GDB and specify the .elf file: `arm-none-eabi-gdb MioLink_testing_f103.elf`
 3. Connect to the MioLink: `target extended-remote COM9`  
-NOTE: On Windows, use `COMx` format for ports 0-9 and `\\.\COMx` for ports 9+ (where x - is the port number).  
+NOTE: On Windows, use `COMx` format for ports 0-9 and `\\.\COMx` for ports starting from the 10 (where x - is the port number).  
 Example: `(gdb) target extended-remote \\.\COM10`
 4. Use the commands from the list above, for example:  
 ```
