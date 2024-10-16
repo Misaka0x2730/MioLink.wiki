@@ -59,6 +59,10 @@ HAL_GetTick () at ../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c:305
 ```
 5. Work as you would with a regular GDB server.
 
+# CLion
+Unfortunately, as of now (October 2024), CLion does not support `extended-remote`, making it impossible to set up debugging in CLion without resorting to dirty hacks with .gdbinit.  
+If that doesn’t scare you and you know what you're doing, you can find more information [here](https://youtrack.jetbrains.com/issue/CPP-7090/Remote-GDB-Support-extended-remote-mode).
+
 # STM32CubeIDE
 1. Go to _Run_ -> _Debug Configurations_;
 2. In _GDB Hardware Debugging_, add new configuration:  
