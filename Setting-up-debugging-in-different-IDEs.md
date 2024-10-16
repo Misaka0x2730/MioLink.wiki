@@ -77,6 +77,6 @@ and the COM port number for MioLink’s GDB interface:
 ![image](https://github.com/user-attachments/assets/a995ad65-bc95-453b-a70a-752c94076fed)
 6. That’s it! To save the configuration, click Apply, and click Debug to start the debugging process.
 
-
-
-  
+# Conclusion
+This page contains only basic information on how to get started with MioLink.  
+For more details, please refer to [the Black Magic Probe documentation](https://black-magic.org/index.html).
