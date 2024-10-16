@@ -49,5 +49,5 @@ Keep in mind that the `monitor rtt enable` command also does not persist its sta
 
 # Troubleshooting
 This page describes only the basic setup for UART, SWO, and RTT.  
-If you encounter any issues, please refer to the Black Magic Probe documentation for further information: [SWO](https://black-magic.org/usage/swo.html), [RTT](https://black-magic.org/usage/rtt.html).
+If you encounter any issues, please refer to the [Black Magic Probe documentation](https://black-magic.org/index.html) for further information: [SWO](https://black-magic.org/usage/swo.html), [RTT](https://black-magic.org/usage/rtt.html).
 
