@@ -1,0 +1,20 @@
+There are currently 2 hardware revisions of the MioLink board (rev.A and rev.B), with the following differences:
+
+Power system: In `rev.A`, there is a hardware bug that causes the current value provided by the device on pin 1 (Vtref) of the debug connector to be unlimited, as pin 5 of the TPS2553 is mistakenly connected to ground (pin 2) instead of the input voltage (pin 1).  
+As a result, the current is limited only by the LDO (LP5907MFX-3.3), which means approximately 250mA of total current on the 3.3V line.
+
+`rev.B` uses a DC-DC converter to get 3.3V from 5V, and the current supplied to the debug connector is limited to around ~350 mA (min. 300, max. 400).
+
+rev. A  |  rev. B
+:------:|:-------:
+![image](https://github.com/user-attachments/assets/ca20d195-47d2-4530-8daa-e9d0aed68b91) | ![image](https://github.com/user-attachments/assets/b5c66c69-2552-469a-bd72-b8bd37ff3a03)
+
+RP2040 pinout:
+`rev. B` uses different SWD pins, allowing `TARGET_TMS_DIR` to be switched using sideset.  
+In `rev. A`, TMS_DIR is switched using `set pins` command, which requires one additional PIO command.
+
+rev. A  |  rev. B
+:------:|:-------:
+![image](https://github.com/user-attachments/assets/52540214-c3d2-485e-b494-284d056f1e19) |  ![image](https://github.com/user-attachments/assets/e805d54b-b6ff-479b-9715-8bb07b4c417d)
+
+
