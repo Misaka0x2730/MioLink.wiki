@@ -10,7 +10,7 @@ rev. A  |  rev. B
 ![image](https://github.com/user-attachments/assets/ca20d195-47d2-4530-8daa-e9d0aed68b91) | ![image](https://github.com/user-attachments/assets/b5c66c69-2552-469a-bd72-b8bd37ff3a03)
 
 JTAG/SWD GPIO:
-`rev. B` uses different SWD pins, allowing `TARGET_TMS_DIR` to be switched using sideset.  
+`rev. B` uses different JTAG/SWD pins, allowing `TARGET_TMS_DIR` to be switched using sideset.  
 In `rev. A`, TMS_DIR is switched using `set pins` command, which requires one additional PIO command.
 
 rev. A  |  rev. B
