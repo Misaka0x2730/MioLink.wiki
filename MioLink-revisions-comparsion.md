@@ -15,6 +15,6 @@ In `rev. A`, TMS_DIR is switched using `set pins` command, which requires one ad
 
 rev. A  |  rev. B
 :------:|:-------:
-![image](https://github.com/user-attachments/assets/52540214-c3d2-485e-b494-284d056f1e19) |  ![image](https://github.com/user-attachments/assets/e805d54b-b6ff-479b-9715-8bb07b4c417d)
+![image](https://github.com/user-attachments/assets/abfdc1a5-e2f4-4952-90f3-83b00cb5d3d0) |  ![image](https://github.com/user-attachments/assets/e805d54b-b6ff-479b-9715-8bb07b4c417d)
 
 
