@@ -87,4 +87,4 @@ and the COM port number for MioLink’s GDB interface:
 
 # Conclusion
 This page contains only basic information on how to get started with MioLink.  
-For more details, please refer to the [Black Magic Probe documentation](https://black-magic.org/index.html).
+For more details, please refer to [the Black Magic Probe documentation](https://black-magic.org/index.html).
