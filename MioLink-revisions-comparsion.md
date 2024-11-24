@@ -17,7 +17,7 @@ rev. A  |  rev. B
 In `rev. A`, the TMS_DIR and TCK pins are not consecutive, which prevents changing the value of the TMS_DIR pin using side-set.  
 Instead, an additional `set pins` command is required.
 
-In `rev. B`, this has been fixed. The side-set pins are now TCK and TMS_DIR, allowing the TMS direction to be changed and the direction of the external level shifter to be switched with a single PIO command (set pindirs, x side y) instead of the two commands required in `rev. A` (set pindirs, x and set pins, y).
+In `rev. B`, this has been fixed. The side-set pins are now TCK and TMS_DIR, allowing the TMS direction to be changed and the direction of the external level shifter to be switched with a single PIO command (`set pindirs, x side y`) instead of the two commands required in `rev. A` (`set pindirs, x` and `set pins, y`).
 
 rev. A  |  rev. B
 :------:|:-------:
