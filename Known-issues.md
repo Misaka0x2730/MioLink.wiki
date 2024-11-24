@@ -7,3 +7,4 @@ It seems to be somehow related to context switching, as after moving the GDB tas
 Link to the issue - https://github.com/Misaka0x2730/MioLink/issues/2
 
 Workaround: for debug firmware to work with STM32F103 (and probably with all STM32F1xx) use interface frequency 1MHz or lower (monitor frequency 1M).  
+Or just use the release firmware.
