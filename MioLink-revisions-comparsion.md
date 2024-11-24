@@ -32,5 +32,5 @@ rev. A  |  rev. B
 <img width="474" alt="image" src="https://github.com/user-attachments/assets/312d7ed7-1b20-4254-a44b-037f6211b5e4"> | <img width="474" alt="image" src="https://github.com/user-attachments/assets/194af3f3-debe-4fe8-bd67-d4e49a85959d">
 
 # RESET button
-A `rev. A` device has two buttons: BOOT and RST.  
+`rev. A` devices have two buttons: BOOT and RST.  
 In `rev. B`, the RST button was removed, as USB-MSC boot mode can be triggered by holding the BOOT button while the device is powered off, then powering it on (i.e., plugging in the USB cable).
