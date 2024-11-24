@@ -103,7 +103,7 @@ Option     | Description
 |:---------|:----------------------------|
 executable | Path to your .elf executable,<br> e.g. `${workspaceRoot}/build/MioLink_testing_f103.elf`.<br> For CMake applications, you can use `${command:cmake.launchTargetPath}`
 device | Target device, e.g. `STM32F103`
-BMPGDBSerialPort | Black Magic Probe serial port, `\\.\COMx` for Windows,<br> `/dev/ttyACMx` for Linux and `/dev/cu.usbmodem1201` for Mac OS
+BMPGDBSerialPort | Black Magic Probe serial port, `\\.\COMx` for Windows,<br> `/dev/ttyACMx` for Linux and `/dev/cu.usbmodemX` for Mac OS
 powerOverBMP | Set to `enable` to power the target from the probe or <br> `disable` if the target is self-powered
 svdFile | optional, specify the path to .svd file (registers description), e.g. `STM32F103.svd`
 
