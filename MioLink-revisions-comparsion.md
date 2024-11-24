@@ -5,7 +5,8 @@ There are currently 2 hardware revisions of the MioLink board (`rev.A` and `rev.
 In `rev.A`, there is a hardware bug that causes the current value provided by the device on pin 1 (Vtref) of the debug connector to be unlimited, as pin 5 of the TPS2553 is mistakenly connected to ground (pin 2) instead of the input voltage (pin 1).  
 As a result, the current is limited only by the LDO (LP5907MFX-3.3), which means approximately 250mA of total current on the 3.3V line.
 
-`rev.B` uses a DC-DC converter to get 3.3V from 5V, and the current supplied to the debug connector is limited to around ~350 mA (min. 300, max. 400).
+This problem was fixed and `rev.B`.
+Also `rev.B` uses a DC-DC converter to get 3.3V from 5V, and the current supplied to the debug connector is limited to around ~350 mA (min. 300, max. 400).
 
 rev. A  |  rev. B
 :------:|:-------:
