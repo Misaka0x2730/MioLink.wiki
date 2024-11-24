@@ -71,6 +71,61 @@ HAL_GetTick () at ../Drivers/STM32F1xx_HAL_Driver/Src/stm32f1xx_hal.c:305
 Unfortunately, as of now (October 2024), CLion does not support `extended-remote`, making it impossible to set up debugging in CLion without resorting to dirty hacks with .gdbinit.  
 If that doesn’t scare you and you know what you're doing, you can find more information [here](https://youtrack.jetbrains.com/issue/CPP-7090/Remote-GDB-Support-extended-remote-mode).
 
+# VSCode
+1. Install [cortex-debug](https://github.com/Marus/cortex-debug) extension;
+2. Create (or modify) `launch.json` file in `.vscode` folder;
+3. Add the debug configuration:
+`{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BMP Debug",
+      "type": "cortex-debug",
+      "servertype": "bmp",
+      "request": "launch",
+      "cwd": "${workspaceRoot}",
+      "executable": "<path to .elf executable>",
+      "interface": "swd",
+      "device": "<target device>",
+      "BMPGDBSerialPort": "<probe serial port>",
+      "powerOverBMP": "<enable or disable>",
+      "runToEntryPoint": "main",
+      "svdFile": "<path to .svd file>"
+    }
+  ]
+}`
+
+Options description:
+
+Option     | Description
+|:---------|:----------------------------|
+executable | Path to your .elf executable,<br> e.g. `${workspaceRoot}/build/MioLink_testing_f103.elf`.<br> For CMake applications, you can use `${command:cmake.launchTargetPath}`
+device | Target device, e.g. STM32F103
+BMPGDBSerialPort | Black Magic Probe serial port,<br> `\\.\COMx` for Windows, `/dev/ttyACMx` for Linux <br> and `/dev/cu.usbmodem1201` for Mac OS
+powerOverBMP | Set to `enable` to power the target from the probe or <br> `disable` if the target is self-powered
+svdFile | optional, specify the path to .svd file (registers description), e.g. `STM32F103.svd`
+
+Full configuration example for a CMake-based project for STM32F103 which is powered from the BMP:
+`{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "BMP Debug",
+      "type": "cortex-debug",
+      "servertype": "bmp",
+      "request": "launch",
+      "cwd": "${workspaceRoot}",
+      "executable": "${command:cmake.launchTargetPath}",
+      "interface": "swd",
+      "device": "STM32F103",
+      "BMPGDBSerialPort": "/dev/cu.usbmodem1201",
+      "powerOverBMP": "enable",
+      "runToEntryPoint": "main",
+      "svdFile": "STM32F103.svd"
+    }
+  ]
+}`
+
 # STM32CubeIDE
 1. Go to _Run_ -> _Debug Configurations_;
 2. In _GDB Hardware Debugging_, add new configuration:  
