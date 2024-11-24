@@ -1,5 +1,5 @@
 # Overview
-There are currently 2 hardware revisions of the MioLink board (`rev.A` and `rev.B`), this page describes their differences.
+There are currently 2 hardware revisions of the MioLink board (`rev.A` and `rev.B`), this page describes their differences.  
 Note: The information on this page applies only to _MioLink_ and is not relevant to _MioLink_Pico_.
 
 # Power supply
@@ -14,8 +14,10 @@ rev. A  |  rev. B
 ![image](https://github.com/user-attachments/assets/ca20d195-47d2-4530-8daa-e9d0aed68b91) | ![image](https://github.com/user-attachments/assets/b5c66c69-2552-469a-bd72-b8bd37ff3a03)
 
 # JTAG/SWD GPIO
-`rev. B` uses different JTAG/SWD pins, allowing `TARGET_TMS_DIR` to be switched using sideset.  
-In `rev. A`, TMS_DIR is switched using `set pins` command, which requires one additional PIO command.
+In `rev. A`, the TMS_DIR and TCK pins are not consecutive, which prevents changing the value of the TMS_DIR pin using side-set.  
+Instead, an additional `set pins` command is required.
+
+In `rev. B`, this has been fixed. The side-set pins are now TCK and TMS_DIR, allowing the TMS direction to be changed and the direction of the external level shifter to be switched with a single PIO command (set pindirs, x side y) instead of the two commands required in `rev. A` (set pindirs, x and set pins, y).
 
 rev. A  |  rev. B
 :------:|:-------:
