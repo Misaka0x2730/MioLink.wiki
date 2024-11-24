@@ -75,7 +75,8 @@ If that doesn’t scare you and you know what you're doing, you can find more in
 1. Install [cortex-debug](https://github.com/Marus/cortex-debug) extension;
 2. Create (or modify) `launch.json` file in `.vscode` folder;
 3. Add the debug configuration:
-`{
+```
+{
   "version": "0.2.0",
   "configurations": [
     {
@@ -93,7 +94,8 @@ If that doesn’t scare you and you know what you're doing, you can find more in
       "svdFile": "<path to .svd file>"
     }
   ]
-}`
+}
+```
 
 Options description:
 
@@ -106,7 +108,8 @@ powerOverBMP | Set to `enable` to power the target from the probe or <br> `disab
 svdFile | optional, specify the path to .svd file (registers description), e.g. `STM32F103.svd`
 
 Full configuration example for a CMake-based project for STM32F103 which is powered from the BMP:
-`{
+```
+{
   "version": "0.2.0",
   "configurations": [
     {
@@ -124,7 +127,8 @@ Full configuration example for a CMake-based project for STM32F103 which is powe
       "svdFile": "STM32F103.svd"
     }
   ]
-}`
+}
+```
 
 # STM32CubeIDE
 1. Go to _Run_ -> _Debug Configurations_;
