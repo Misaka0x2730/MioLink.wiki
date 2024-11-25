@@ -36,7 +36,8 @@ Available Targets:
 No. Att Driver
  1      STM32F1 L/M density M3
 ```
-If you have multiple targets (e.g., in a JTAG chain), specify the index of the desired target.
+If you have multiple targets (e.g., in a JTAG chain), specify the index of the desired target.  
+NOTE: If you want to work with the target via the JTAG interface, but JTAG is disabled in the target's current firmware, you will need to connect the target's NRST pin to the probe and add `monitor connect_rst enable` to the list of commands before `monitor jtag_scan`.
 
 # No IDE (GDB command line interface)
 1. Open the command line;
