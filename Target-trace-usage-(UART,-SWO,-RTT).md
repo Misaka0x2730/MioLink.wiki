@@ -4,7 +4,7 @@
 ![image](https://github.com/user-attachments/assets/1bdf81f1-b004-4730-8354-1438451e61a2)
 3. That's it!
 
-### UART on the 10-pin JTAG connector (works only for MioLink):
+### UART on the 10-pin JTAG connector (works only for MioLink)
 When the target is debugged via the SWD interface, the JTAG TDI and TDO pins can be used as UART TX and RX, respectively (TDI - MioLink TX, TDO - MioLink RX).  
 This allows, for example, using a single 10-pin connector for both target debugging and debug output from the target.
 To enable this feature, add the command `monitor uart_on_tdi_tdo enable` to the GDB commands.  
